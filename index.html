@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Software Project Documentation</title>
+  <style>
+    :root {
+      --bg: #f7f7fb;
+      --card: #ffffff;
+      --ink: #111827;
+      --muted: #6b7280;
+      --brand: #2563eb;
+      --accent: #e5e7eb;
+      --ring: rgba(37, 99, 235, .25);
+    }
+    html, body {
+      margin: 0; padding: 0; background: var(--bg); color: var(--ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.5;
+    }
+    .container { max-width: 1000px; margin: 48px auto; padding: 0 20px; }
+    .header {
+      background: linear-gradient(135deg, #eef2ff, #ecfeff);
+      border: 1px solid var(--accent);
+      box-shadow: 0 10px 30px rgba(0,0,0,.05);
+      border-radius: 20px;
+      padding: 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .subtitle { color: var(--muted); margin: 0; }
+    .toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    button {
+      border: 1px solid var(--accent); background: #fff; color: var(--ink);
+      padding: 10px 14px; border-radius: 12px; cursor: pointer; font-weight: 600;
+      transition: box-shadow .2s ease, transform .02s ease;
+    }
+    button.primary { background: var(--brand); color: #fff; border-color: var(--brand); }
+    button:focus { outline: none; box-shadow: 0 0 0 4px var(--ring); }
+    button:active { transform: translateY(1px); }
+
+    section.card {
+      background: var(--card); border: 1px solid var(--accent);
+      border-radius: 20px; padding: 20px; margin-top: 20px;
+    }
+    section.card h2 { margin-top: 0; font-size: 20px; }
+
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { display: grid; gap: 6px; }
+    .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+    .value { border: 1px dashed var(--accent); border-radius: 12px; padding: 10px 12px; min-height: 20px; }
+
+    table { width: 100%; border-collapse: collapse; }
+    thead th { text-align: left; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+    tbody td, thead th { border-bottom: 1px solid var(--accent); padding: 12px; vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    .tasks { margin: 0; padding-left: 18px; }
+
+    .muted { color: var(--muted); }
+    .badge { display: inline-block; padding: 4px 10px; background: #eff6ff; color: #1e40af; border-radius: 999px; font-size: 12px; border: 1px solid #dbeafe; }
+
+    .footnote { font-size: 12px; color: var(--muted); margin-top: 10px; }
+
+    .rtl { direction: rtl; }
+    .rtl table th, .rtl table td { text-align: right; }
+
+    @media print {
+      body { background: #fff; }
+      .header, section.card { box-shadow: none; }
+      .toolbar { display: none !important; }
+      .container { margin: 0; max-width: none; }
+      button { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="doc">
+    <div class="header">
+      <h1>Software Project Documentation</h1>
+      <p class="subtitle">Project requirements, timeline, and tests overview</p>
+      <div class="toolbar">
+        <button class="primary" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>1. Project Information</h2>
+      <div class="grid">
+        <div class="field"><span class="label">Project Name</span><div class="value" contenteditable>Qudorat Laboratory</div></div>
+        <div class="field"><span class="label">Version</span><div class="value" contenteditable>Meta 1.8.0</div></div>
+        <div class="field"><span class="label">Client</span><div class="value" contenteditable>Qudorat Laboratory</div></div>
+        <div class="field"><span class="label">Developer</span><div class="value" contenteditable>Mohamed Yasser</div></div>
+      </div>
+     
+    </section>
+
+    <section class="card">
+      <h2>2. Requirements</h2>
+      <div class="grid">
+        <div class="field"><span class="label">Functional Requirements</span>
+          <div class="value" contenteditable>
+            <ul>
+              <li>Project Invoice</li>
+              <li>Update Paid Info In Dashboard Roles</li>
+              <li>Add Paid Cycle</li>
+            </ul>
+          </div>
+        </div>
+        <div class="field"><span class="label">Non-Functional Requirements</span>
+          <div class="value" contenteditable>
+            <ul>
+              <li>Update Tests Reports Style To be Certified</li>
+            
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+
+    <section class="card">
+      <h2>3. Tests Timeline</h2>
+    
+      <div style="overflow:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Test Name</th>
+              <th>Start Date</th>
+              <th>End Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td contenteditable>Test 1 — Sieve Analysis</td>
+              <td contenteditable>Start Date </td>
+              <td contenteditable>Start Date + 2 Days</td>
+            
+            </tr>
+            <tr>
+              <td contenteditable>Test 2 — Asphalt Marshall</td>
+              <td contenteditable>Start Date + 2 Days</td>
+              <td contenteditable>Start Date + 4 Days</td>
+              
+            </tr>
+            <tr>
+              <td contenteditable>Test 3 — Compressive Strength</td>
+              <td contenteditable>Start Date + 4 Days</td>
+              <td contenteditable>Start Date + 6 Days</td>
+              
+            </tr>
+            <tr>
+              <td contenteditable>Test 4 — Atterberg Limits</td>
+              <td contenteditable>Start Date + 8 Days</td>
+              <td contenteditable>Start Date + 10 Days</td>
+              
+            </tr>
+            <tr>
+              <td contenteditable>Test 5 — Moisture Density Relationship</td>
+              <td contenteditable>Start Date + 10 Days</td>
+              <td contenteditable>Start Date + 12 Days</td>
+          
+            </tr>
+          </tbody>
+        </table>
+      </div>
+  
+    </section>
+
+  </div>
+
+  <script>
+    function toggleRTL() {
+      var doc = document.getElementById('doc');
+      doc.classList.toggle('rtl');
+    }
+  </script>
+</body>
+</html>
